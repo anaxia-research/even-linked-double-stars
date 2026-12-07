@@ -1,7 +1,7 @@
 # even-linked-double-stars
 
 Lean 4 formalization accompanying the paper
-*On the Ramsey Numbers of Even-Linked Double Stars* by Deep Bhattacharjee and Catherine Demetriades.
+*On the Ramsey Numbers of Even-Linked Double Stars* by Deep Bhattacharjee, Ushashi Bhattacharya and Catherine Demetriades.
 
 `f n m p = max(2n+2p-1, n+2m+3p-1)` is the conjectured Ramsey number of the even-linked double star
 `S_{2p}(n,m)`, and `g n m p = max(2n+2m+2p-1, n+m+3p+1)` that of the odd-linked double star `S_{2p+1}(n,m)`.
