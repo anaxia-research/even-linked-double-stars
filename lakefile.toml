@@ -1,0 +1,5 @@
+name = "EvenLinkedDoubleStars"
+defaultTargets = ["EvenLinkedDoubleStars"]
+
+[[lean_lib]]
+name = "EvenLinkedDoubleStars"
